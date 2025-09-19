@@ -1,0 +1,798 @@
+/*home1.jsp*/
+    .tagline-section {
+            text-align: center;
+            padding: 40px 20px;
+            background: #fff3e0;
+        }
+        .tagline-section h1 {
+            font-size: 2em;
+            margin-bottom: 15px;
+            color: #e65100;
+        }
+        .tagline-section p {
+            font-size: 1.2em;
+            margin: 8px 0;
+            color: #4e342e;
+        }
+        .tagline-section a {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: #ff5722;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 6px;
+            transition: background 0.3s ease;
+        }
+        .tagline-section a:hover {
+            background: #e64a19;
+        }
+      
+    .info-section1 {
+        display: flex;
+        align-items: center;
+        padding: 40px 20px;
+        gap: 20px;
+        background: #fff8f0;
+        margin-bottom: 20px;
+    }
+    .info-section1:nth-child(even) {
+        flex-direction: row-reverse;
+        background: #fff3e0;
+    }
+    .info-section1 img {
+        width: 45%;
+        border-radius: 10px;
+        box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+    }
+    .info-text1 {
+        width: 55%;
+    }
+    .info-text1 h2 {
+        font-size: 1.8em;
+        margin-bottom: 10px;
+        color: #e65100;
+    }
+    .info-text1 p {
+        font-size: 1.1em;
+        color: #5d4037;
+        margin-bottom: 15px;
+        line-height: 1.5;
+    }
+    .info-text1 a {
+        display: inline-block;
+        padding: 10px 20px;
+        background: #ff5722;
+        color: white;
+        text-decoration: none;
+        border-radius: 6px;
+        transition: background 0.3s ease;
+    }
+    .info-text1
+    a:hover {
+        background: #e64a19;
+    }
+
+
+/*home.jsp*/
+
+/* ======== Reset some default spacing ======== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* ======== Header ======== */
+header {
+    height: 50px;
+    background-color: orange;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 50px;
+    color: white;
+}
+
+.header-left h2 {
+    font-size: 2rem;
+    margin: 0;
+}
+
+.header-right a {
+    color: white;
+    font-size: 1.1rem;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.header-right a:hover {
+    text-decoration: underline;
+}
+
+
+
+
+/* ======== LOGIN SECTION ======== */
+.login-section {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 100vh;
+    background: url('../images/home.jpg') no-repeat center center;
+    background-size: cover;
+    position: relative;
+    padding-right: 80px; 
+}
+
+
+.login-form {
+    position: relative;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    z-index: 1;
+    width: 350px;
+}
+
+.login-form h2 {
+    text-align: center;
+    font-size: 26px;
+    color: #ff6600;
+    margin-bottom: 25px;
+}
+
+.login-form label {
+    font-size: 16px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.login-form input[type="email"],
+.login-form input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.login-form input[type="submit"] {
+    background-color: #ff6600;
+    color: white;
+    padding: 12px;
+    width: 100%;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.login-form input[type="submit"]:hover {
+    background-color: #e65c00;
+}
+/* ======== REGISTER SECTION ======== */
+.register-section {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 100vh;
+    background: url('../images/home.jpg') no-repeat center center;
+    background-size: cover;
+    position: relative;
+    padding-right: 80px; 
+}
+
+.register-form {
+    position: relative;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    z-index: 1;
+    width: 350px;
+}
+
+.register-form h2 {
+    text-align: center;
+    font-size: 26px;
+    color: #ff6600;
+    margin-bottom: 25px;
+}
+
+.register-form label {
+    font-size: 16px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.register-form input[type="text"],
+.register-form input[type="email"],
+.register-form input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.register-form input[type="submit"] {
+    background-color: #ff6600;
+    color: white;
+    padding: 12px;
+    width: 100%;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.register-form input[type="submit"]:hover {
+    background-color: #e65c00;
+}
+
+
+
+
+/* ======== WHITE BACKGROUND SECTIONS ======== */
+.food-gallery,
+.why-choose,
+footer{
+    text-align: center;
+    color:#e65c00;
+    background-color: white;
+    padding: 40px;
+}
+
+/* ======== Horizontal Scroll Food Gallery ======== */
+.gallery-scroll {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.gallery-scroll img {
+    height:90px;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+.gallery-scroll img {
+    width: 220px;          /* Fixed width */
+    height: 220px;         /* Fixed height */
+    object-fit: cover;     /* Crop kar ke fill karega without distortion */
+    border-radius:25px;   /* Rounded corners */
+}
+
+
+/* ======== Horizontal Scroll Features ======== */
+.features-scroll {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.feature-card {
+    background: #f7f7f7;
+    padding: 20px;
+    border-radius: 10px;
+    min-width: 200px;
+    flex-shrink: 0;
+    color:black;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.feature-card img {
+    height: 60px;      /* Adjust height to icon size */
+    width: 60px;       /* Keep square proportion */
+    object-fit: contain;  /* Maintain aspect ratio without distortion */
+    margin-bottom: 10px;  /* Space between image and text */
+}
+/* ======== Footer ======== */
+footer {
+    text-align: center;
+    color:white;
+    
+   
+    background-color: orange;
+}
+/* Menu*/
+/* ---------- SUB NAVIGATION BAR ---------- */
+.sub-nav {
+    background: #f39c12;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    font-size: 18px;
+}
+.sub-nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+.sub-nav a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- MENU GRID LAYOUT ---------- */
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* ---------- MENU CARD STYLING ---------- */
+.menu-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    background: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+}
+.menu-card:hover {
+    transform: translateY(-5px);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.menu-card h3 {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+.menu-card p {
+    color: #27ae60;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* ---------- BUTTONS ---------- */
+.menu-card button {
+    background: #e74c3c;
+    border: none;
+    padding: 8px 12px;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 5px;
+    width: 100%;
+}
+.menu-card button:hover {
+    background: #c0392b;
+}
+
+.menu-card .fav-btn {
+    background: #2980b9;
+}
+.menu-card .fav-btn:hover {
+    background: #1f6391;
+}
+.menu-card img {
+    width: 100%;
+    height: 180px; /* सभी images की same height */
+    object-fit: cover; /* proportion maintain + crop if needed */
+    border-radius: 8px; /* थोड़ सा rounded corner look */
+}
+
+/* Buy Now button style */
+.buy-btn {
+    background-color: #ff9800;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    border-radius: 5px;
+}
+.buy-btn:hover {
+    background-color: #e68900;
+}
+
+/* Row of buttons */
+.button-row {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 5px;
+}
+
+.cart-btn, .fav-btn {
+    flex: 1;
+    padding: 8px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.cart-btn {
+    background-color: #4caf50;
+    color: white;
+}
+.cart-btn:hover {
+    background-color: #45a049;
+}
+
+.fav-btn {
+    background-color: #f44336;
+    color: white;
+}
+.fav-btn:hover {
+    background-color: #d32f2f;
+}
+
+
+/* order.jsp */
+.order-content-container {
+    margin: 30px auto;
+    max-width: 480px;
+    padding: 25px 30px;
+    background: #fff;
+    border: 3px solid #ff6600; /* यहाँ border लगा */
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* Order page के heading */
+.order-content-container h2 {
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #ff6600;
+    padding-bottom: 8px;
+}
+
+/* Form के अंदर के लेबल */
+.order-content-container form label {
+    font-weight: 600;
+    color: #555;
+    display: block;
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+/* Textarea styling */
+.order-content-container form textarea {
+    width: 100%;
+    border: 1.5px solid #ccc;
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 14px;
+    resize: vertical;
+    transition: border-color 0.3s ease;
+}
+
+.order-content-container form textarea:focus {
+    border-color: #ff6600;
+    outline: none;
+}
+
+/* Select dropdown styling */
+.order-content-container form select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1.5px solid #ccc;
+    font-size: 15px;
+    transition: border-color 0.3s ease;
+}
+
+.order-content-container form select:focus {
+    border-color: #ff6600;
+    outline: none;
+}
+
+/* Submit button */
+.order-content-container form button[type="submit"] {
+    background-color: #ff6600;
+    color: white;
+    border: none;
+    padding: 12px 0;
+    width: 100%;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.order-content-container form button[type="submit"]:hover {
+    background-color: #e65c00;
+}
+/* cart.jsp */
+body {
+    font-family: Arial, sans-serif;
+    background: #f9f9f9;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background: #ff8800;
+    padding: 18px 30px;
+    color: #fff;
+}
+
+.header-left h2 {
+    margin: 0;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* Cart header */
+.cart-header {
+    display: flex;
+justify-content: space-between;
+    align-items: center;
+    width: 85%;
+    margin: 30px auto 15px auto;
+    padding-bottom: 12px;
+    border-bottom: 2px solid orange;
+}
+
+.cart-title {
+    font-size: 28px;
+    color: #ff6600;
+    font-weight: bold;
+}
+
+.cart-actions {
+    display: flex;
+    gap: 10px;
+    width: 100%;                /* poora row occupy kare */
+    max-width: 200px;           /* optional: limit max width */
+}
+
+.cart-actions ,.cart-btn {
+    flex: 1;                    /* sab buttons equal width le lenge */
+    padding: 10px 15px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    display: inline-block;       /* <a> aur <button> ko equal banane ke liye */
+}
+
+.cart-actions, .cart-btn.danger {
+    background-color:#ff6600;
+}
+
+
+
+/* Empty cart */
+.empty-cart-msg {
+    text-align: center;
+    font-size: 18px;
+    margin: 50px 0;
+    color: #444;
+}
+
+/* Cart container & items */
+.cart-container {
+    width: 85%;
+    margin: 20px auto 40px auto;
+}
+
+.cart-item-card {
+    display: flex;
+    align-items: flex-start;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    margin-bottom: 22px;
+    padding: 18px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    background-color: #fff;
+    transition: transform 0.2s ease;
+}
+
+.cart-item-card:hover {
+    transform: scale(1.01);
+}
+
+.cart-item-img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-right: 20px;
+}
+
+.cart-item-details h3 {
+    margin: 0 0 10px 0;
+    font-size: 20px;
+    color: #333;
+}
+
+.cart-item-details p {
+    margin: 4px 0;
+    font-size: 15px;
+    color: #555;
+}
+
+/* Buttons row inside card */
+.cart-actions-row {
+    display: flex;
+
+    gap: 12px;
+    margin-top: 12px;
+}
+
+/* Buy & Remove buttons */
+.buy-now-btn,
+.remove-btn {
+    flex: 1;                /* equal width */
+    text-align: center;
+    padding: 10px 0;
+    font-size: 15px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s;
+    min-width: 300px;       /* prevents too small buttons */
+}
+
+.buy-now-btn {
+    
+    background-color: #ff6600;
+    color: #fff;
+}
+
+.buy-now-btn:hover {
+    background-color: #e65c00;
+    transform: translateY(-2px);
+}
+
+.remove-btn {
+   
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.remove-btn:hover {
+    background-color: #c82333;
+    transform: translateY(-2px);
+}
+
+/* Cart total */
+.cart-total {
+    text-align: right;
+    font-size: 20px;
+    margin: 20px 0;
+    color: #ff6600;
+    font-weight: bold;
+}
+
+/* Buy all button */
+.buy-now-form {
+    text-align: center;
+    margin: 30px 0;
+}
+
+
+/*favourite.jsp*/
+
+.favt-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 85%;
+    margin: 30px auto 15px auto;
+    padding-bottom: 12px;
+    border-bottom: 2px solid orange;
+}
+
+.favt-title {
+    font-size: 28px;
+    color: #ff6600;
+    font-weight: bold;
+}
+
+.favt-actions {
+    display: flex;
+    gap: 10px;
+    width: 100%;                /* poora row occupy kare */
+    max-width: 200px;           /* optional: limit max width */
+}
+
+.favt-actions ,.favt-btn {
+    flex: 1;                    /* sab buttons equal width le lenge */
+    padding: 10px 15px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    display: inline-block;       /* <a> aur <button> ko equal banane ke liye */
+}
+
+.favt-actions, .favt-btn.danger {
+    background-color:#ff6600;
+}
+
+/* Main container ko center align */
+.favt-container {
+    width:90%;               /* optional: content ki max width */
+    margin: 0 auto;           /* center horizontally */
+    text-align: center;       /* andar ka text aur content center */
+}
+
+/* Items ko left-right ke bajaye center dikhane ke liye */
+.favt-container ul {
+    background-color:#ccc;
+    padding: 0;
+    list-style: none;
+}
+
+.favt-container li {
+    display: inline-block;     /* har item ko block ki tarah treat karo */
+    text-align: center;        /* item ke andar ka content bhi center */
+    margin: 20px;
+}
+
+
+
+
+
+/*profile.jsp*/
+
+
+
+/* Profile content ke liye border box */
+.profile-box {
+    margin:100px 100px 500px 500px;
+    border: 2px solid #333;        /* Border around box */
+    border-radius: 12px;           /* Rounded corners */
+    padding: 30px;                 /* Inner spacing */
+    background-color: #fff;        /* White box */
+    text-align: center;            /* Text center */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* Shadow effect */
+    width: 400px;                  /* Fix box width */
+}
+
+
+
+/* Heading ka color */
+.profile-box h2 {
+    color: #0073e6;  /* Blue */
+    margin-bottom: 15px;
+}
+
+/* Normal text ka color */
+.profile-box p {
+    color: #444; /* Dark gray */
+    font-size: 16px;
+    margin: 8px 10px;
+}
+.profile-box a {
+        display: inline-block;
+        padding: 10px 20px;
+        background: #ff5722;
+        color: white;
+        text-decoration: none;
+        border-radius: 6px;
+        transition: background 0.3s ease;
+    }
